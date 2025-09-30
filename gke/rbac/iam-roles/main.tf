@@ -1,5 +1,5 @@
 provider "google" {
-  region = "us-central1"
+  region = "me-central-2"
 }
 
 provider "kubernetes" {

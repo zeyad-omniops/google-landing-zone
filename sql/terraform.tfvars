@@ -60,7 +60,7 @@ sql_instances_config = {
     }
     read_replicas = {
       replica = {
-        region                = "us-west3"
+        region                = "us-west3" # replica in different region 
         zone                  = "us-west3-c"
         machine_type          = "db-perf-optimized-N-2"
         disk_type             = "PD_SSD"

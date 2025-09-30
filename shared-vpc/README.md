@@ -1,5 +1,8 @@
 # Network Shared VPC Management
 
+check the documentation [here](https://cloud.google.com/architecture/blueprints/security-foundations/networking#hub-spoke-network-topology)
+
+
 This Terraform configuration manages Shared VPC (Virtual Private Cloud) networks for the fintech production infrastructure, providing a centralized networking foundation for multiple service projects.
 
 ## Overview

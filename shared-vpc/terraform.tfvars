@@ -1,6 +1,6 @@
 billing_account_id = "0123451-678901-ABCDEF" # Replace with your actual billing account ID
 folder_id          = "1234567890"
-region             = "us-central1"
+region             = "me-central-2"
 
 labels = {
   environment = "dev"
@@ -107,7 +107,7 @@ data_proxy_subnet = {
 
 gke_cloud_nat_config = {
   router_name                        = "gke-router"
-  router_region                      = "us-central1"
+  router_region                      = "me-central-2"
   router_asn                         = 64514
   nat_name                           = "gke-nat"
   nat_ip_allocate_option             = "AUTO_ONLY"
@@ -120,7 +120,7 @@ gke_cloud_nat_config = {
 
 data_cloud_nat_config = {
   router_name                        = "data-router"
-  router_region                      = "us-central1"
+  router_region                      = "me-central-2"
   router_asn                         = 64514
   nat_name                           = "data-nat"
   nat_ip_allocate_option             = "AUTO_ONLY"
@@ -249,14 +249,14 @@ enable_shared_vpc = true
 gke_subnet_iam_bindings = {
   gke-subnet = {
     subnetwork = "gke-subnet"
-    region     = "us-central1"
+    region     = "me-central-2"
     members = [
       # GKE service accounts will be added dynamically based on service projects
     ]
   }
   gke-proxy-subnet = {
     subnetwork = "gke-proxy-subnet"
-    region     = "us-central1"
+    region     = "me-central-2"
     members = [
       # GKE service accounts will be added dynamically based on service projects
     ]
@@ -266,14 +266,14 @@ gke_subnet_iam_bindings = {
 data_subnet_iam_bindings = {
   data-subnet = {
     subnetwork = "data-subnet"
-    region     = "us-central1"
+    region     = "me-central-2"
     members = [
       # Data service accounts will be added dynamically based on service projects
     ]
   }
   data-proxy-subnet = {
     subnetwork = "data-proxy-subnet"
-    region     = "us-central1"
+    region     = "me-central-2"
     members = [
       # Data service accounts will be added dynamically based on service projects
     ]
