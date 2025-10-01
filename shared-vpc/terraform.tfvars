@@ -191,6 +191,7 @@ gke_firewall_rules = {
     ]
     deny = []
   }
+}
 
 data_firewall_rules = {
   data-allow-internal = {
@@ -343,5 +344,3 @@ dns_records = {
     rrdatas  = ["10.161.4.11"]
   }
 }
-
-
