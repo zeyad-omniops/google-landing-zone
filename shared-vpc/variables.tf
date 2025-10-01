@@ -33,7 +33,7 @@ variable "data_vpc_name" {
 variable "region" {
   description = "The region where the VPC will be created"
   type        = string
-  default = "me-central-2"
+  default     = "me-central-2"
 
   validation {
     condition     = can(regex("^[a-z0-9-]+$", var.region))
