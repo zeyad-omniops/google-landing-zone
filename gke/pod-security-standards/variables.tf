@@ -1,6 +1,7 @@
 variable "region" {
   description = "The GCP region where the GKE cluster is located"
   type        = string
+  default     = "me-central-2"
 }
 
 variable "kubeconfig_path" {

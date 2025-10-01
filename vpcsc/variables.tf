@@ -1,3 +1,9 @@
+variable "region" {
+  description = "The region to deploy to"
+  type        = string
+  default     = "me-central-2"
+}
+
 variable "organization_id" {
   description = "The organization ID where the VPC SC policy will be created"
   type        = string

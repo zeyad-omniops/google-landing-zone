@@ -1,7 +1,7 @@
 variable "region" {
   description = "The region to deploy to"
   type        = string
-  default     = "us-central1"
+  default     = "me-central-2"
 }
 
 variable "net_svpc_backend_bucket" {

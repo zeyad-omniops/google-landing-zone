@@ -1,7 +1,7 @@
 variable "region" {
   description = "GCP region"
   type        = string
-  default     = "europe-central2"
+  default     = "me-central-2"
 }
 
 variable "net_svpc_backend_bucket" {

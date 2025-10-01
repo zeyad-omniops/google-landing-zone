@@ -1,3 +1,4 @@
+region = "me-central-2"
 authorized_networks = [
   "0.0.0.0/0"
 

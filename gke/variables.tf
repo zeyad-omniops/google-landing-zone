@@ -1,7 +1,7 @@
 variable "region" {
   description = "The GCP region for resources"
   type        = string
-  default     = "us-central1"
+  default     = "me-central-2"
 
   validation {
     condition     = can(regex("^[a-z0-9-]+$", var.region))

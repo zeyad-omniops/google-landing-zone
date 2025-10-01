@@ -1,4 +1,4 @@
-region                                 = "us-central1"
+region                                 = "me-central-2"
 enable_sql_iam                         = true
 gke_workload_identity_service_accounts = {}
 enable_os_login_iam                    = true

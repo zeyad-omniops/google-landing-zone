@@ -26,7 +26,7 @@ variable "svc_projects_backend_prefix" {
 variable "region" {
   description = "The region where the bastion host will be created"
   type        = string
-  default     = "us-central1"
+  default     = "me-central-2"
 }
 
 variable "zone" {

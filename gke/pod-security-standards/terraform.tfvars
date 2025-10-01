@@ -1,4 +1,4 @@
-region       = "us-central1"
+region       = "me-central-2"
 project_id   = "gke-project"
 cluster_name = "gke-cluster"
 
