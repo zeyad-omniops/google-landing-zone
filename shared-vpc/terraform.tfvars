@@ -31,7 +31,7 @@ firewall_config = {
   enable_ssh_from_iap       = true
   enable_health_checks      = true
   enable_internal_traffic   = true
-  allowed_ssh_source_ranges = ["35.235.240.0/20"]
+  allowed_ssh_source_ranges = ["35.235.240.0/20"]  # contains all IP addresses that IAP uses for TCP forwarding
 }
 
 project_id    = "host-project"
@@ -191,6 +191,7 @@ gke_firewall_rules = {
     ]
     deny = []
   }
+}
 
 data_firewall_rules = {
   data-allow-internal = {

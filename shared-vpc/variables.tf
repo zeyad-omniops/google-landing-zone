@@ -313,10 +313,10 @@ variable "labels" {
   default     = {}
 }
 
-variable "billing_account" {
-  description = "The billing account ID to associate with the projects."
-  type        = string
-}
+# variable "billing_account" {
+#   description = "The billing account ID to associate with the projects."
+#   type        = string
+# }
 
 variable "billing_account_id" {
   description = "The billing account ID to associate with the projects"
