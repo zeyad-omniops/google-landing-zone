@@ -1,7 +1,7 @@
 variable "region" {
   description = "The GCP region where the GKE cluster is located"
   type        = string
-  default = "me-central-2"
+  default     = "me-central-2"
 }
 variable "namespaces" {
   description = "List of namespaces to apply network policies to"
